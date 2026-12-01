@@ -1,3 +1,5 @@
+#Jeremy Was here 
+#Program works fine
 def is_even(num):
     return num % 2 == 0
 
